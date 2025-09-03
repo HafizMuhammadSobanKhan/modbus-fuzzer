@@ -1,0 +1,6 @@
+{
+  "target_ip": "127.0.0.1",
+  "target_port": 5020,
+  "timeout": 1.5,
+  "fuzz_count": 10000
+}

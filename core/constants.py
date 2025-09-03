@@ -1,0 +1,15 @@
+MODBUS_PORT = 502  # Default TCP port
+
+# Modbus Function Codes
+FUNCTION_CODES = {
+    "READ_COILS": 0x01,
+    "READ_DISCRETE_INPUTS": 0x02,
+    "READ_HOLDING_REGISTERS": 0x03,
+    "READ_INPUT_REGISTERS": 0x04,
+    "WRITE_SINGLE_COIL": 0x05,
+    "WRITE_SINGLE_REGISTER": 0x06,
+    "WRITE_MULTIPLE_COILS": 0x0F,
+    "WRITE_MULTIPLE_REGISTERS": 0x10
+}
+
+MODBUS_HEADER_SIZE = 7  # MBAP header: Transaction ID (2) + Protocol ID (2) + Length (2) + Unit ID (1)
