@@ -62,28 +62,6 @@ Unlike blind fuzzers, this framework mutates **critical fields** using **semanti
 ## 🏗️ Project Structure
 
 ```
-
-modbus-fuzzer/
-├── core/
-│   ├── builder.py         # Builds valid Modbus packets
-│   ├── mutator.py         # Field-aware mutation logic
-│   ├── sender.py          # TCP socket layer with timeout handling
-│   ├── logger.py          # Logs responses (TXT + CSV)
-│   ├── constants.py       # Function codes & protocol constants
-│   └── pretty\_printer.py  # Parses packets for readable logs
-├── config/
-│   └── config.json        # Target configuration
-├── logs/                  # Fuzz session logs
-├── seeds/                 # Optional seed inputs
-├── main.py                # Entry point for fuzzing
-├── dummy\_server.py        # Simulated Modbus server
-├── requirements.txt
-└── README.md
-
-````
-
----
-
 ## ⚙️ Configuration
 
 Edit `config/config.json`:
