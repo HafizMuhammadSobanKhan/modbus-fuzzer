@@ -1,3 +1,5 @@
+# core/constants.py
+
 MODBUS_PORT = 502  # Default TCP port
 
 # Modbus Function Codes
@@ -9,7 +11,13 @@ FUNCTION_CODES = {
     "WRITE_SINGLE_COIL": 0x05,
     "WRITE_SINGLE_REGISTER": 0x06,
     "WRITE_MULTIPLE_COILS": 0x0F,
-    "WRITE_MULTIPLE_REGISTERS": 0x10
+    "WRITE_MULTIPLE_REGISTERS": 0x10,
+    "READ_FILE_RECORD": 0x14,
+    "WRITE_FILE_RECORD": 0x15,
+    "MASK_WRITE_REGISTER": 0x16,
+    "READ_WRITE_MULTIPLE_REGISTERS": 0x17,
+    "READ_FIFO_QUEUE": 0x18,
+    "ENCAP_INTERFACE_TRANSPORT": 0x2B
 }
 
-MODBUS_HEADER_SIZE = 7  # MBAP header: Transaction ID (2) + Protocol ID (2) + Length (2) + Unit ID (1)
+MODBUS_HEADER_SIZE = 7  # MBAP header size: Transaction ID (2) + Protocol ID (2) + Length (2) + Unit ID (1)
