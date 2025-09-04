@@ -169,8 +169,8 @@ python3 dummy_server.py
 
 ```
 ## 📄 License
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-This project is licensed under the [MIT License](LICENSE).
 
 
 
