@@ -168,8 +168,6 @@ python3 dummy_server.py
 **Hafiz Muhammad Soban Khan**
 
 ```
-## 📄 License
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 
 
