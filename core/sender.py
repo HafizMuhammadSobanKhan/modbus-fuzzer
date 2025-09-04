@@ -11,7 +11,7 @@ def send_packet(ip, port, packet, timeout=1.5):
             s.connect((ip, port))
             s.sendall(packet)
 
-            response = s.recv(256)
+            response = s.recv(1024)
             return response if response else b"ERROR: Empty response"
 
     except socket.timeout:
