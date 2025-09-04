@@ -57,9 +57,6 @@ Unlike blind fuzzers, this framework mutates **critical fields** using **semanti
 | `zero`     | Force field to `0x00`                            |
 | `inc/dec`  | Increment/decrement multibyte fields             |
 
----
-
-## 🏗️ Project Structure
 
 ```
 ## ⚙️ Configuration
